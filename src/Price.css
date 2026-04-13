@@ -1,0 +1,107 @@
+.pricing-section {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Inter', sans-serif;
+    text-align: center;
+  }
+  
+  .pricing-header h2 {
+    font-size: 48px;
+    margin-top: 10px;
+    font-weight: 700;
+    color: #111;
+  }
+  
+  .pricing-grid {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+  }
+  
+  .price-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 16px;
+    padding: 40px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    transition: transform 0.3s ease;
+  }
+  
+  /* Applying your custom green #E6E58B to the featured card */
+  .price-card.featured {
+    border: 2px solid #E6E58B; 
+    box-shadow: 0 10px 30px rgba(230, 229, 139, 0.2);
+  }
+  
+  .price-card h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+  }
+  
+  .plan-desc {
+    color: #666;
+    font-size: 14px;
+    min-height: 40px;
+  }
+  
+  .price-value {
+    margin: 24px 0;
+  }
+  
+  .amount {
+    font-size: 40px;
+    font-weight: 700;
+  }
+  
+  .duration {
+    color: #888;
+    margin-left: 8px;
+  }
+  
+  .feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 40px 0;
+    flex-grow: 1;
+  }
+  
+  .feature-list li {
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: #333;
+    display: flex;
+    align-items: center;
+  }
+  
+  .check-icon {
+    margin-right: 12px;
+    font-weight: bold;
+  }
+  
+  .cta-button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    background: #1a1d23; /* Dark button from image */
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  /* Highlight button with your brand color */
+  .featured .cta-button {
+    background: #E6E58B;
+    color: #1a1d23;
+  }
+  
+  .cta-button:hover {
+    opacity: 0.9;
+  }
